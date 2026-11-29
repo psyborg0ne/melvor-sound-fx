@@ -3,9 +3,9 @@
 
 | 💾 Downloads | 👤 Subscribers | 👍 Positive | 👎 Negative | % Positive | Rating |
 |------------|-------------|------------|------------|------------|--------|
-| 1887 | 521 | 22 | 0 | 100 | Very Positive |
+| 1898 | 526 | 22 | 0 | 100 | Very Positive |
 
-_Last updated: 2026-11-22 06:11 UTC_
+_Last updated: 2026-11-29 06:52 UTC_
 <!-- MODIO:END -->
 
 ### Melvor Sound FX
